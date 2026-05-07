@@ -1,0 +1,22 @@
+{
+  "name": "@global-store/ui-components",
+  "private": false,
+  "version": "1.0.0",
+  "description": "公共UI组件库",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "lint": "eslint --ext .js,.ts,.tsx src/"
+  },
+  "dependencies": {
+    "antd": "latest",
+    "react": "latest"
+  },
+  "devDependencies": {
+    "@types/react": "latest",
+    "eslint": "latest",
+    "typescript": "latest"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "wallet-center",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Wallet Center",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint --ext .js,.jsx,.ts,.tsx src/"
+  },
+  "dependencies": {
+    "react": "latest",
+    "react-dom": "latest",
+    "ethers": "latest"
+  },
+  "devDependencies": {
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "@vitejs/plugin-react": "latest",
+    "eslint": "latest",
+    "typescript": "latest",
+    "vite": "latest"
+  }
+}

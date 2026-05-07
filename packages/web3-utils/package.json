@@ -1,0 +1,22 @@
+{
+  "name": "@global-store/web3-utils",
+  "private": false,
+  "version": "1.0.0",
+  "description": "Web3钱包公共工具",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "lint": "eslint --ext .js,.ts src/"
+  },
+  "dependencies": {
+    "ethers": "latest",
+    "react": "latest"
+  },
+  "devDependencies": {
+    "@types/react": "latest",
+    "eslint": "latest",
+    "typescript": "latest"
+  }
+}

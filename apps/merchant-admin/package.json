@@ -1,0 +1,25 @@
+{
+  "name": "merchant-admin",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Merchant Admin Dashboard",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint --ext .js,.jsx,.ts,.tsx src/"
+  },
+  "dependencies": {
+    "antd": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "@vitejs/plugin-react": "latest",
+    "eslint": "latest",
+    "typescript": "latest",
+    "vite": "latest"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "platform-admin",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Platform Admin Dashboard",
+  "scripts": {
+    "dev": "umi dev",
+    "build": "umi build",
+    "start": "umi start",
+    "lint": "eslint --ext .js,.jsx,.ts,.tsx src/"
+  },
+  "dependencies": {
+    "@ant-design/pro-components": "latest",
+    "antd": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "umi": "latest"
+  },
+  "devDependencies": {
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "eslint": "latest",
+    "typescript": "latest"
+  }
+}
